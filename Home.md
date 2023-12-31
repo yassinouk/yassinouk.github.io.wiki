@@ -1,6 +1,6 @@
 # Readme
 
-![Hero Image](ensate.png) <!-- hero image -->
+![Hero Image](https://github.com/yassinouk/yassinouk.github.io/blob/master/ensate.png) <!-- hero image -->
 
 ## Auteur
 Yassin OUAKKA
